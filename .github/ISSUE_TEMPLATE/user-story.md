@@ -19,13 +19,6 @@ As a **role** I can **capability** so that **received benefit**
 - [ ]
 
 ---
-name: Create running events
-about: This is our default user story template
-title: 'USER STORY: <TITLE>'
-labels: ''
-assignees: ''
-
----
 
 As a **site administrator** I can **create running events** so that **community members can participate in organised runs**.
 
@@ -41,13 +34,6 @@ As a **site administrator** I can **create running events** so that **community 
 - [ ] Display published events on the website.
 
 ---
-name: Manage existing events
-about: This is our default user story template
-title: 'USER STORY: <TITLE>'
-labels: ''
-assignees: ''
-
----
 
 As a **site administrator** I can **edit and cancel existing events** so that **community members have access to accurate and up-to-date information**.
 
@@ -61,13 +47,6 @@ As a **site administrator** I can **edit and cancel existing events** so that **
 - [ ] Implement event update and cancellation functionality.
 - [ ] Restrict these operations to authorised administrators.
 - [ ] Test that changes are displayed correctly.
-
----
-name: Moderate community comments
-about: This is our default user story template
-title: 'USER STORY: <TITLE>'
-labels: ''
-assignees: ''
 
 ---
 
